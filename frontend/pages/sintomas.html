@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/frontend/styles/pagesStyle.css">
+    <title>Análise de sintomas</title>
+</head>
+<body>
+    
+    <div class="container">
+
+        <div class="topo">
+            <h1>🩺 Análise de Sintomas</h1>
+
+            <p>
+                Descreva seus sintomas para receber uma análise inteligente.
+            </p>
+        </div>
+
+        <div class="card">
+
+            <textarea
+                id="sintomas"
+                placeholder="Ex: Estou com febre, tosse e dor no corpo..."
+            ></textarea>
+
+            <button id="btnAnalisar">
+                Analisar Sintomas
+            </button>
+
+        </div>
+
+        <div class="resultado" id="resultado">
+
+            <h2>Resultado</h2>
+
+            <p>
+                A análise aparecerá aqui...
+            </p>
+
+        </div>
+
+    </div>
+
+    <script src="/frontend/scripts/scriptSintomas.js"></script>
+</body>
+</html>
